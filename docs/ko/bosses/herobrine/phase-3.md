@@ -45,6 +45,8 @@
 > [!TIP]
 > 두 번째 충격파가 나간 이후 히로빈 아래의 빨간 영역 밖으로 나갔다가, 세 번째 충격파가 나오기 전에 다시 들어가야 합니다.
 
+<video src="/assets/videos/herobrine/storm_success.mp4" controls style="width: 100%; border-radius: 8px;"></video>
+
 ### <img src="/assets/images/items/soul_infused_copper.png" width="28" style="display: inline; vertical-align: middle; image-rendering: pixelated;" /> 폭격
 
 다수의 부패의 별을 소환해 지면을 향해 발사하며, 이 중 3개는 공격 대상을 향해 발사합니다.  
@@ -80,9 +82,14 @@
 - **대상에게 [낙인](./index#낙인)이 1스택 이상 있는 경우**
   - 배경도 초록빛으로 보입니다.
   - 빈 공간에 서 있는 대상에게 4개의 낙인을 추가합니다.
+  - 초록색 영역 위에 서 있는 대상의 [낙인](./index#낙인)을 제거합니다.
 
 > [!TIP]
-> 배경이 초록빛으로 보이면 **초록색 영역 위**에, 흑백으로 보이면 **비어 있는 공간**에 서 있어야 합니다.
+> 배경이 흑백으로 보이면 **비어 있는 공간**에, 초록빛으로 보이면 **초록색 영역 위**에 서 있어야 합니다.
+
+|                        낙인이 없을 때 (배경이 흑백일 때)                        |                       낙인이 있을 때 (배경이 초록빛일 때)                        |
+| :-----------------------------------------------------------------------------: | :------------------------------------------------------------------------------: |
+| <img src="/assets/images/herobrine/ryoiki_gray.gif" width="300" height="300" /> | <img src="/assets/images/herobrine/ryoiki_green.gif" width="300" height="300" /> |
 
 | 항목      | 내용        |
 | --------- | ----------- |

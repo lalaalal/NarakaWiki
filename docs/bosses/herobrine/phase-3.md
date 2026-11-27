@@ -14,6 +14,13 @@ As in Phase 2, getting hit by Herobrine's attacks adds [Stigma](./index#stigma),
 
 Herobrine can only take up to `30` cumulative damage over 2 seconds.
 
+## Recovery
+
+Restores HP by `Total Stigma Stacks × Total Locked Health × 1.5` every 66 ticks.
+
+> [!NOTE]
+> Stigma and Locked Health are aggregated from all living entities attacked by Herobrine.
+
 ## Patterns
 
 Phase 3 features 8 distinct attack patterns. Patterns follow a priority order, and one is chosen at random within the same priority tier.
@@ -37,6 +44,8 @@ After the pattern ends, there is an 80% chance to cast [Parry](#parry).
 
 > [!TIP]
 > After the second shockwave goes off, step outside the red area beneath Herobrine, then move back inside before the third shockwave triggers.
+
+<video src="/assets/videos/herobrine/storm_success.mp4" controls style="width: 100%; border-radius: 8px;"></video>
 
 ### <img src="/assets/images/items/soul_infused_copper.png" width="28" style="display: inline; vertical-align: middle; image-rendering: pixelated;" /> Star Shooting
 
@@ -73,9 +82,14 @@ While Ryoiki Tenkai is being cast, everything except Herobrine and players freez
 - **If the target has 1 or more stacks of [Stigma](./index#stigma)**
   - The background also appears tinted green.
   - Adds 4 stacks of Stigma to targets standing in empty spaces.
+  - Removes all [Stigma](./index#stigma) from targets standing on the green zones.
 
 > [!TIP]
-> Stand on a **green zone** when the background looks green, and in an **empty space** when the background looks monochrome.
+> Stand in an **empty space** when the background looks monochrome, and on a **green zone** when the background looks green.
+
+|                 When there is no Stigma (Grayscale Background)                  |                     When Stigma is active (Green Background)                     |
+| :-----------------------------------------------------------------------------: | :------------------------------------------------------------------------------: |
+| <img src="/assets/images/herobrine/ryoiki_gray.gif" width="300" height="300" /> | <img src="/assets/images/herobrine/ryoiki_green.gif" width="300" height="300" /> |
 
 | Property  | Details         |
 | --------- | --------------- |
